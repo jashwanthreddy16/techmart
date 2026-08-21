@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Build outputs
+dist/
+**/dist/
+build/
+
+# Local database and env
+backend/database.json
+*.env
+.env.local
+
+# IDE & System files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
